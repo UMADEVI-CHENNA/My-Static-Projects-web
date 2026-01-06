@@ -1,0 +1,417 @@
+.my-projects-page {
+    text-align: center;
+    padding: 24px;
+}
+
+.developer-img {
+    width: 290px;
+}
+
+.my-projects-title {
+    font-size: 25px;
+    color: #183b56;
+    font-family: 'Bree Serif';
+}
+
+.my-projects-description {
+    color: #616e7c;
+    font-size: 12px;
+    font-family: 'Bree Serif';
+}
+
+.project-image {
+    width: 160px;
+    height: 90px;
+    margin: 5px;
+}
+
+.alignment{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.advanced-technologies-bg-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/arvrbg.png');
+    height: 100vh;
+    background-size: cover;
+}
+
+.advanced-technologies-card-container {
+    background-color: white;
+    padding: 25px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.advanced-technologies-card-heading {
+    color: #5752ab;
+    font-family: "Bree Serif";
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.advanced-technologies-card-description {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+.button1 {
+    height: 35px;
+    width: 130px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.learn-more-btn {
+    border-style: solid;
+    border-width: 1px;
+    border-color: #d7dfe9;
+    background-color: white;
+    margin-left: 10px;
+
+}
+
+.save-draft-btn {
+    border-width: 0px;
+    background-color: #5752ab;
+    color: white;
+    margin-left: 10px;
+}
+.navigation{
+    color: transparent;
+}
+
+.button-back{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+
+
+.diwali-top-section {
+  background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-bg.png");
+  height: 30vh;
+  background-size: cover;
+}
+.diwali-top-section-heading {
+  color: white;
+  font-family: "Caveat";
+  font-size: 36px;
+  width: 200px;
+  padding: 20px;
+}
+.diwali-bottom-section {
+  text-align: center;
+  background-color: #e6f6ff;
+  padding: 15px;
+}
+.diwali-card-item {
+  text-align: center;
+  background-color: white;
+  width: 140px;
+  border-radius: 9px;
+  padding: 16px;
+  margin: 15px;
+}
+.diwali-card-image {
+  height: 64px;
+  width: 64px;
+}
+.diwali-card-name {
+  color: #616e7c;
+  font-family: "Roboto";
+  font-size: 12px;
+  font-weight: normal;
+}
+.diwali-card-price {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+.cricketer-page-top-section {
+    background-color: #fb4e71;
+    padding: 16px;
+}
+
+.cricketer-name {
+    color: white;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.cricketer-description {
+    color: white;
+    font-size: 15px;
+    font-family: "Roboto";
+}
+
+.cricketer-bottom-section {
+    background-color: #e6f6ff;
+    padding: 18px;
+}
+
+.cricketer-subheading {
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Roboto";
+}
+
+.cricketer-records-card-container {
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.cricketer-records-text-container {
+    padding: 10px;
+}
+
+.records-title {
+    color: #323f4b;
+    font-size: 17px;
+    font-family: "Roboto";
+}
+
+.records-description {
+    color: #888888;
+    font-size: 14px;
+    font-family: "Roboto";
+}
+
+.video-text {
+    color: #323f4b;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.videos-card-container {
+    padding: 8px;
+}
+
+
+
+
+
+.image {
+    height: 40px;
+    width: 50px;
+    margin-right: 16px;
+}
+
+.covid-bg-container {
+    border-style: solid;
+    border-width: 5px;
+    border-color: #0967d219;
+    padding: 10px;
+}
+
+.covid-heading {
+    color: #707070;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.covid-button {
+    border-radius: 8px;
+    font-family: "Roboto";
+    font-size: 12px;
+
+}
+
+.covid-image1 {
+    height: 90px;
+    width: 110px;
+}
+
+.covid-card {
+    background-color: #0967d219;
+    height: 90px;
+    border-radius: 20px;
+    padding: 18px;
+}
+
+.covid-card-heading {
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: bold;
+    color: #707070;
+
+}
+
+.covid-header {
+    margin: 15px;
+}
+
+.covid-image2 {
+    height: 40px;
+    width: 60px;
+}
+
+.covid-card-text-container {
+    padding: 5px;
+}
+
+.covid-card-description {
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: 500;
+    color: #707070;
+}
+
+.covid-sub-heading {
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: bold;
+    color: #707070;
+    padding: 15px;
+}
+
+.covid-card-container {
+    border-radius: 12px;
+    padding: 8px;
+    margin: 10px;
+}
+
+.covid-card1 {
+    background-color: #3ebd93;
+}
+
+.symptom-text {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.covid-card2 {
+    background-color: #e668a7;
+}
+
+.covid-card3 {
+    background-color: #a368fc;
+}
+
+.covid-end-card-container {
+    background-color: #e12d3919;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.button {
+    font-family: "Roboto";
+    font-size: 10px;
+    border-radius: 10px;
+    background-color: #0967d2;
+}
+.img{
+    border-radius: 5px;
+}
+
+.bg-container {
+    background-image: url('https://new-assets.ccbp.in/frontend/static-website/moon-stars-bg.png');
+    background-size: cover;
+    padding: 20px;
+}
+
+.music-heading {
+    color: white;
+    font-size: 24px;
+    font-family: 'Bree Serif';
+    font-weight: 500;
+}
+
+.music-description {
+    color: white;
+    font-size: 13px;
+    font-family: 'Bree Serif';
+}
+
+.top-card-container {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.bottom-card-bg-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/moon-bg.png');
+    height: 50vh;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+
+.bottom-card-title {
+    color: #ffe7bf;
+    font-family: 'Bree Serif';
+    font-size: 25px;
+}
+
+.music-button {
+    border-width: 0px;
+    background-color: #8e97fd;
+    color: white;
+    font-size: 14px;
+    height: 34px;
+    width: 110px;
+    border-radius: 15px;
+}
+
+
+
+
+.music-details-bg-container {
+    background-color: #03174c;
+}
+
+.music-image {
+    width: 100vw;
+    background-size: cover;
+}
+
+.music-details-container {
+    padding: 15px;
+}
+
+.music-details-description {
+    color: #98a1bd;
+    font-size: 14px;
+    font-family: 'Bree Serif';
+}
+
+.music-duration {
+    color: #98a1bd;
+    font-size: 14px;
+    font-family: 'Bree Serif';
+}
+
+.related-music-text {
+    color: white;
+    font-family: 'Bree Serif';
+    font-size: 17px;
+}
+
+.related-image {
+    height: 90px;
+    width: 130px;
+    margin-bottom: 8px;
+}
+
+.music-related-name {
+    color: white;
+    font-family: 'Bree Serif';
+    font-size: 13px;
+}
+
+.related-card {
+    margin-left: 20px;
+}
+.icon{
+    height: 30px;
+    width: 30px;
+}
